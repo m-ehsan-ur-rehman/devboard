@@ -17,8 +17,8 @@ jobs:
           package-manager-cache: true
           cache-dependency-path: frontend/package-lock.json
       - name: install npm packages
-        run: npm install
-      - run: npm ci
+        run: npm ci
+        working-directory: devboard\frontend\package.json
       - name: Perform linting
         run: npm run lint
       - name: login to Dockerhub
