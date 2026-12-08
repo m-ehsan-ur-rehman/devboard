@@ -21,6 +21,7 @@ jobs:
         working-directory: frontend
       - name: Perform linting
         run: npm run lint
+        working-directory: frontend
       - name: login to Dockerhub
         uses: docker/login-action@v4
         with:
